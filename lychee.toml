@@ -9,6 +9,12 @@ exclude = [
   "https://www.thingiverse.com/.*",
   "https://www.raycast.com/.*",
 
+  # Block CI runners (403) or are flaky (502/503)
+  "https://keeb.io/.*",
+  "https://stackoverflow.com/.*",
+  "https://www.goodreads.com/.*",
+  "https://www.pvv.ntnu.no/.*",
+
   # Ignore my own 404 page
   "https://ratoru.com/404.*"
 ]
