@@ -37,6 +37,8 @@ export function ogMarkup(title: string) {
 					type: "div",
 					props: {
 						style: {
+							// positioned so it paints above the absolute "shadow" card (CSS stacking order)
+							position: "relative",
 							border: "4px solid #000",
 							background: "#fefbfb",
 							borderRadius: "4px",
@@ -62,6 +64,7 @@ export function ogMarkup(title: string) {
 										type: "p",
 										props: {
 											style: {
+												margin: "16px 0 0",
 												fontSize: 72,
 												fontWeight: "bold",
 												maxHeight: "84%",
@@ -86,13 +89,6 @@ export function ogMarkup(title: string) {
 													props: {
 														children: [
 															"by ",
-															{
-																type: "span",
-																props: {
-																	style: { color: "transparent" },
-																	children: '"',
-																},
-															},
 															{
 																type: "span",
 																props: {
